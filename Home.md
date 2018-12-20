@@ -7,6 +7,13 @@
   - Vue.js
   - Nuxt.js
 
+## 設定事項
+- グループメール
+  - life-frog@jinlingren.com
+    - info@jinlingren.com
+    - yoshii.yoshiyuki@gmail.co
+    - yoshii@uhura.jp
+
 ## 必要なもの（足りないもの）
 - Google Firebase
   - 知見
