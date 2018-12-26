@@ -11,8 +11,8 @@
 - グループメール
   - life-frog@jinlingren.com
     - info@jinlingren.com
-    - yoshii.yoshiyuki@gmail.co
-    - yoshii@uhura.jp
+    - yo・・・・.yosh・・・・・@gmail.co
+    - yo・・・・@u・・・・.jp
 
 ## 必要なもの（足りないもの）
 - Google Firebase
